@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261228-102637-7235-GuptaMinimumSpanningTreePairRatioMonotonicity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "216f6ce1418b9ced31bb0b45a1e5c31184c4f151042a0d148842cb3c6b466416",
+      "source": {
+        "revision": "9696546450febfc22c954d89e2fe67368adbc93a",
+        "path": "README.md",
+        "sha256": "0ae43898bcc0c0a4d23a7f18cb01b19c92514971e20406cfd784a570e14b7ec4",
+        "authors": [
+          "Anish Gupta"
+        ],
+        "locator": "Section 7, Problem 7.3, page 18, final question on monotonicity of both ratios",
+        "prior_credit": "Tang and Zhang studied the second moment and pairwise negative correlation. Gupta proved strict inequalities at each size and computed the normalized ratios. Makowiec gave a limit for fixed forests. Schubr obtained general bounds and a result for complete bipartite graphs."
+      },
+      "reading": {
+        "en": {
+          "statement": "For the random minimum spanning tree of the complete graph $K_n$, write $p_0(n)$ for the probability of including a fixed edge. Let $p_1(n)$ and $p_2(n)$ be the probabilities of including both edges of a fixed adjacent pair and a fixed disjoint pair, respectively. Are both sequences $p_i(n)/p_0(n)^2$ nondecreasing in $n$, starting at $n=3$ for $i=1$ and at $n=4$ for $i=2$?",
+          "title": "Monotonicity of edge pair ratios in random minimum spanning trees of complete graphs",
+          "value": "This would decide whether adding a vertex can ever reduce either joint inclusion probability relative to the product of the two marginals."
+        },
+        "zh": {
+          "statement": "在完全图 $K_n$ 的随机最小生成树中，记一条指定边入树的概率为 $p_0(n)$，两条指定的相邻边同时入树的概率为 $p_1(n)$，两条指定的无公共端点的边同时入树的概率为 $p_2(n)$。比值 $p_i(n)/p_0(n)^2$ 是否都随 $n$ 单调不减，其中 $i=1$ 从 $n=3$ 开始，$i=2$ 从 $n=4$ 开始？",
+          "title": "完全图随机最小生成树中两类边对的入树概率比是否单调",
+          "value": "答案将判明，增加一个顶点后，两条边同时入树的概率与各自入树概率之积的比值是否可能下降。"
+        }
+      }
+    }
+  }
 }
