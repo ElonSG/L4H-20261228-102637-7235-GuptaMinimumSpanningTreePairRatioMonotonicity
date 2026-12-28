@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The first adjacent pair is defined at size three and the first disjoint pair at size four.",
+      "clause": "both",
+      "conclusion": "The conjunction requires weak increase for the adjacent-pair and disjoint-pair probabilities after normalization.",
+      "definitions": "The first marked edge joins vertices zero and one. The other joins zero and two, or two and three.",
+      "dependencies": "A tie-free minimum spanning tree contains an edge exactly when it is the least-ranked edge across some cut.",
+      "hypotheses": "Edges are increasing pairs, so reversal cannot introduce duplicates. The host is the simple complete graph.",
+      "nonvacuity": "The exact adjacent count at size three is two of six orders. The disjoint count at size four is 176 of 720.",
+      "quantifiers": "Both independent natural-number assertions are universal over their stated tails.",
+      "scope_and_credit": "Problem 7.3 asks about both ratios in the final sentence. The preceding effective-error question is separate.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The adjacent step from three to four compares three quarters with thirty-four forty-fifths.",
+      "clause": "order",
+      "conclusion": "Cross multiplication of the two positive denominators gives exactly the natural-number inequality in the target.",
+      "definitions": "Pair count filters all distinct edge rankings. Order count is the cardinality of that finite set of rankings.",
+      "dependencies": "Symmetry and the fixed edge count of a spanning tree give marginal probability two divided by size. The constant factor of four cancels.",
+      "hypotheses": "Exchangeability of independent identically distributed atomless weights makes the strict ranks uniformly distributed.",
+      "nonvacuity": "At every admissible size the finite edge type has a numbering by its cardinal, so the ranking count is positive.",
+      "quantifiers": "At each admissible integer size the ratio at that size is compared to the ratio at the next size.",
+      "scope_and_credit": "The question of weak increase is an all-size strengthening beyond the finite evidence in the author's Table 1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A fourth vertex is required for a disjoint pair. At the first disjoint step the ratios are forty-four forty-fifths and 2965 over 3024.",
+      "clause": "domain",
+      "conclusion": "Consecutive weak inequalities imply comparison at every pair of ordered sizes in the domain by induction.",
+      "definitions": "The endpoint coordinates are natural numbers tested against finite vertex indices in the common edge predicate.",
+      "dependencies": "The cut characterization comes from Kruskal's rule. If an edge is accepted, its current component gives a witnessing cut.",
+      "hypotheses": "The marked endpoints exist and are distinct in exactly the requested ranges, including the first allowed size in each range.",
+      "nonvacuity": "Each marked pair is an acyclic set of two edges and extends to a tree of the complete graph at every allowed size.",
+      "quantifiers": "The adjacent clause has lower endpoint three and the disjoint clause has lower endpoint four, with no upper cutoff.",
+      "scope_and_credit": "The independent domain boundaries agree with the definitions of the two ratios in Section 1.2 and Table 1.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "dffdcbe0dfbd5365b70c73407eb1ea2dac41fb0ad43b870e6e7c59530678c260",
+  "repository": "lean4human/L4H-20261228-102637-7235-GuptaMinimumSpanningTreePairRatioMonotonicity",
+  "reviewer_operation": "site-review-mP9ayEdjnLaoti5aKWkaPT1_RaYa-z-JAWamR7YYVNo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The two universal clauses cover exactly the two adjacent-step inequalities. The finite ranking model gives the tie-free minimum spanning tree probabilities by the cut property and uniform edge ranks. The explicit normalizing marginal and the cardinalities of the ranking spaces make cross multiplication equivalent to the original ordered comparisons.",
+  "source_digest": "0ae43898bcc0c0a4d23a7f18cb01b19c92514971e20406cfd784a570e14b7ec4",
+  "target_id": "proposition"
+}
