@@ -1,0 +1,77 @@
+ComponentEvent.lean: OK
+ComponentOrderBijection.lean: OK
+ComponentOrderCounting.lean: OK
+ComponentOrderSum.lean: OK
+ComponentUniformRestriction.lean: OK
+CutReachability.lean: OK
+GuptaComponentCount.lean: OK
+Target.lean: OK
+GuptaSizeExpectation.lean: OK
+GuptaRelabel.lean: OK
+GuptaMergerCount.lean: OK
+GuptaWeightDifference.lean: OK
+check_sizes.rs: OK
+verify-gupta.sh: OK
+GuptaSizeAudit.md: OK
+baseline-sha256.txt: OK
+cold-replay.log: OK
+FiniteRankHazard.lean: OK
+GuptaOccupancy.lean: OK
+GuptaHarmonicWeight.lean: OK
+check_rank_weight.rs: OK
+verify-rank-weight.sh: OK
+GuptaRankWeightAudit.md: OK
+cold-rank-weight.log: OK
+rank-weight-axioms.log: OK
+GuptaOrderedPrefixReward.lean: OK
+GuptaDegreeIncrement.lean: OK
+GuptaBlockReward.lean: OK
+verify-degree-prefix.sh: OK
+GuptaDegreePrefixAudit.md: OK
+cold-degree-prefix.log: OK
+'MstCut.rankMinimalCutIffNoEarlierPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstCut.separatingCutIffNoEarlierPath' does not depend on any axioms
+'MstComponent.component_iff' does not depend on any axioms
+'MstComponent.component_at_rank_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.complete_component_appearance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.complete_component_appearance_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.internals_depend_only_on_internal_ranks' does not depend on any axioms
+'MstComponent.first_boundary_depends_only_on_crossing_ranks' does not depend on any axioms
+'MstComponent.ranked_cut_iff_separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.prefix_reachability_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.selected_component_appearance_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderBijection.Layout.rank_before_first_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderBijection.filter_preserves_relative_rank' depends on axioms: [propext]
+'MstComponent.OrderBijection.inverse_rank_list_idx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderBijection.inverse_rank_list_nodup' depends on axioms: [propext, Quot.sound]
+'MstComponent.OrderBijection.layout_component_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderBijection.enumerated_component_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderBijection.fixed_prefix_bijection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderBijection.Layout.lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderCounting.fixedPrefixOrders_mem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderCounting.fixedPrefixOrders_nodup' depends on axioms: [propext, Quot.sound]
+'MstComponent.OrderCounting.fixedPrefixOrders_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderCounting.FiniteRanking.order_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderCounting.restriction_fiber_exact_rankings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderCounting.restriction_fiber_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderCounting.restriction_fiber_times_factorial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MstComponent.OrderCounting.orders_length' depends on axioms: [propext, Quot.sound]
+'MstComponent.OrderCounting.orders_nodup' depends on axioms: [propext, Quot.sound]
+'MstComponent.OrderCounting.orders_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderSum.count_connected_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderSum.card_full_orders_of_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderSum.uniform_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GuptaComponentCount.componentOrderCount_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying GuptaBlockDegree
+replaying GuptaDeficit
+replaying GuptaMeanDegreeScore
+'GuptaBlockDegree.block_degree_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GuptaBlockDegree.sum_block_reward_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GuptaDeficit.total_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GuptaMeanDegreeScore.meanFinalScore_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+K2: 1 ranks, exact mean degree score 0/1
+K3: 6 ranks, exact mean degree score 2/1
+K4: 720 ranks, exact mean degree score 68/15
+K5: 3628800 ranks, exact mean degree score 919/126
