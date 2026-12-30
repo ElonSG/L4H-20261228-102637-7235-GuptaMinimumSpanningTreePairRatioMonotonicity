@@ -1,0 +1,7 @@
+Command session: 78757
+Chunk identifier: a7b1ee
+Lean invocation: lean --trust=0 -j1 -DwarningAsError=true -o GuptaPackedKernelFull.olean GuptaPackedKernelFull.lean
+Theorem: GuptaComponentIntegral.packed_kernel_full
+Terminal exit code: 137
+Captured final stdout and stderr were empty.
+No further attempt was started.

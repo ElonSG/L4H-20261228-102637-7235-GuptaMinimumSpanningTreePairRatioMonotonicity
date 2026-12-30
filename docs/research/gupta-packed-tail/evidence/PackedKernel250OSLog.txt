@@ -1,0 +1,2 @@
+Timestamp               Ty Process[PID:TID]
+2026-12-30 11:50:43.626 Df kernel[0:7c9] low swap: killing largest compressed process with pid 23191 (lean) and size 148586 MB
