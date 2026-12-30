@@ -1,0 +1,9 @@
+Lean 4.35.0, Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679
+lean --trust=0 -j1 -DwarningAsError=true and leanchecker -v
+Session 46942 successfully replayed GuptaCutoffBeta before reporting the next source's error.
+Session 22902 successfully replayed GuptaCutoffLower and GuptaCutoffUpper before reporting the initial assembly's error.
+Session 85791
+'GuptaParkingStop.strict_tail_twoHundred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GuptaParkingStop.frozen_target_of_prefix_200' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying GuptaCutoffJoin
+Terminal exit code: 0
