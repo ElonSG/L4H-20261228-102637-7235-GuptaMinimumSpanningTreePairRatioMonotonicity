@@ -1,0 +1,186 @@
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Checking GuptaParkingStop
+replaying GuptaParkingStop
+Checking GuptaParkingSplit
+replaying GuptaParkingSplit
+Checking GuptaParkingWeights
+replaying GuptaParkingWeights
+Checking GuptaCircularParking
+replaying GuptaCircularParking
+Checking Target
+replaying Target
+Checking CutReachability
+'MstCut.rankMinimalCutIffNoEarlierPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstCut.separatingCutIffNoEarlierPath' does not depend on any axioms
+replaying CutReachability
+Checking ComponentEvent
+'MstComponent.component_iff' does not depend on any axioms
+'MstComponent.component_at_rank_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.complete_component_appearance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.complete_component_appearance_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.internals_depend_only_on_internal_ranks' does not depend on any axioms
+'MstComponent.first_boundary_depends_only_on_crossing_ranks' does not depend on any axioms
+'MstComponent.ranked_cut_iff_separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.prefix_reachability_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.selected_component_appearance_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ComponentEvent
+Checking ComponentOrderBijection
+'MstComponent.OrderBijection.Layout.rank_before_first_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderBijection.filter_preserves_relative_rank' depends on axioms: [propext]
+'MstComponent.OrderBijection.inverse_rank_list_idx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderBijection.inverse_rank_list_nodup' depends on axioms: [propext, Quot.sound]
+'MstComponent.OrderBijection.layout_component_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderBijection.enumerated_component_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderBijection.fixed_prefix_bijection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderBijection.Layout.lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ComponentOrderBijection
+Checking ComponentOrderCounting
+'MstComponent.OrderCounting.fixedPrefixOrders_mem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderCounting.fixedPrefixOrders_nodup' depends on axioms: [propext, Quot.sound]
+'MstComponent.OrderCounting.fixedPrefixOrders_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderCounting.FiniteRanking.order_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderCounting.restriction_fiber_exact_rankings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderCounting.restriction_fiber_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderCounting.restriction_fiber_times_factorial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MstComponent.OrderCounting.orders_length' depends on axioms: [propext, Quot.sound]
+'MstComponent.OrderCounting.orders_nodup' depends on axioms: [propext, Quot.sound]
+'MstComponent.OrderCounting.orders_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ComponentOrderCounting
+Checking ComponentOrderSum
+'MstComponent.OrderSum.count_connected_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ComponentOrderSum
+Checking ComponentUniformRestriction
+'MstComponent.OrderSum.card_full_orders_of_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MstComponent.OrderSum.uniform_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ComponentUniformRestriction
+Checking GuptaComponentCount
+'GuptaComponentCount.componentOrderCount_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying GuptaComponentCount
+Checking GuptaSizeExpectation
+replaying GuptaSizeExpectation
+Checking GuptaBetaDifference
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+replaying GuptaBetaDifference
+Checking GuptaComponentIntegral
+replaying GuptaComponentIntegral
+Checking GuptaPolynomialEvaluation
+replaying GuptaPolynomialEvaluation
+Checking GuptaRelabel
+replaying GuptaRelabel
+Checking FiniteRankHazard
+replaying FiniteRankHazard
+Checking GuptaOccupancy
+replaying GuptaOccupancy
+Checking GuptaMergerCount
+replaying GuptaMergerCount
+Checking GuptaWeightDifference
+replaying GuptaWeightDifference
+Checking GuptaHarmonicWeight
+replaying GuptaHarmonicWeight
+Checking GuptaSizeIntegral
+replaying GuptaSizeIntegral
+Checking GuptaStandardConnectivity
+replaying GuptaStandardConnectivity
+Checking GuptaWeightIntegral
+replaying GuptaWeightIntegral
+Checking GuptaComponentPolynomial
+replaying GuptaComponentPolynomial
+Checking GuptaConnectivityRecurrence
+replaying GuptaConnectivityRecurrence
+Checking GuptaParkingRecurrence
+replaying GuptaParkingRecurrence
+Checking GuptaBetaWeight
+replaying GuptaBetaWeight
+Checking GuptaParkingTilt
+replaying GuptaParkingTilt
+Checking GuptaParkingUniform
+replaying GuptaParkingUniform
+Checking GuptaParkingRequestPolynomial
+replaying GuptaParkingRequestPolynomial
+Checking GuptaParkingFirstStopPolynomial
+replaying GuptaParkingFirstStopPolynomial
+Checking GuptaParkingFirstStopReplay
+'GuptaParkingStop.firstStopMoments_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GuptaParkingStop.replayMomentBounds_ninety' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GuptaParkingStop.firstStopMoments_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying GuptaParkingFirstStopReplay
+Checking GuptaParkingFirstStopSound
+replaying GuptaParkingFirstStopSound
+Checking GuptaParkingMomentJoin
+replaying GuptaParkingMomentJoin
+Checking GuptaTiltProductMonotonicity
+replaying GuptaTiltProductMonotonicity
+Checking GuptaHyperbolicInequality
+replaying GuptaHyperbolicInequality
+Checking GuptaExponentialMoments
+replaying GuptaExponentialMoments
+Checking GuptaGeometricVariance
+replaying GuptaGeometricVariance
+Checking GuptaParkingMoments
+replaying GuptaParkingMoments
+Checking GuptaParkingDerivative
+replaying GuptaParkingDerivative
+Checking GuptaUniformParkingMoment
+'GuptaParkingStop.conditionalMean_zero_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GuptaParkingStop.conditionalMean_zero_eq_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying GuptaUniformParkingMoment
+Checking GuptaBetaBounds
+replaying GuptaBetaBounds
+Checking GuptaParkingBetaBounds
+replaying GuptaParkingBetaBounds
+Checking GuptaParkingMomentBounds
+'GuptaParkingStop.parkingSlope_bounds_of_firstStopMoments' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying GuptaParkingMomentBounds
+Checking GuptaParkingElasticity
+replaying GuptaParkingElasticity
+Checking GuptaParkingAdjacentTail
+replaying GuptaParkingAdjacentTail
+Checking GuptaParkingWeightBounds
+replaying GuptaParkingWeightBounds
+Checking GuptaParkingDisjointTail
+replaying GuptaParkingDisjointTail
+Checking GuptaOrderedPrefixReward
+replaying GuptaOrderedPrefixReward
+Checking GuptaDegreeIncrement
+replaying GuptaDegreeIncrement
+Checking GuptaBlockReward
+replaying GuptaBlockReward
+Checking GuptaBlockDegree
+replaying GuptaBlockDegree
+Checking GuptaDeficit
+replaying GuptaDeficit
+Checking GuptaMeanDegreeScore
+replaying GuptaMeanDegreeScore
+Checking GuptaEdgePairCounting
+replaying GuptaEdgePairCounting
+Checking GuptaPairRelabel
+replaying GuptaPairRelabel
+Checking GuptaEdgeRatios
+replaying GuptaEdgeRatios
+Checking GuptaRationalTail
+replaying GuptaRationalTail
+Checking GuptaParkingTailJoin
+replaying GuptaParkingTailJoin
+Checking GuptaParkingClosedTail
+replaying GuptaParkingClosedTail
+Checking GuptaCoefficientIntegral
+replaying GuptaCoefficientIntegral
+Checking GuptaCoefficientBounds
+replaying GuptaCoefficientBounds
+Checking GuptaParkingTaylor
+replaying GuptaParkingTaylor
+Checking PortableTailAxioms
+'GuptaParkingStop.connected_taylor_parking_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GuptaParkingStop.requestMoment_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GuptaParkingStop.requestMoment_eq_firstStop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GuptaParkingStop.certifiedParkingSlopeBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GuptaParkingStop.rational_tail_of_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GuptaParkingStop.frozen_target_of_certified_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PortableTailAxioms

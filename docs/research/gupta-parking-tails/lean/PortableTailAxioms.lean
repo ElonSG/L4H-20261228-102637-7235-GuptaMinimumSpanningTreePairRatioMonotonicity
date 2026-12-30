@@ -1,0 +1,9 @@
+import GuptaParkingClosedTail
+import GuptaParkingTaylor
+
+#print axioms GuptaParkingStop.connected_taylor_parking_moment
+#print axioms GuptaParkingStop.requestMoment_recurrence
+#print axioms GuptaParkingStop.requestMoment_eq_firstStop
+#print axioms GuptaParkingStop.certifiedParkingSlopeBounds
+#print axioms GuptaParkingStop.rational_tail_of_anchor
+#print axioms GuptaParkingStop.frozen_target_of_certified_tails
